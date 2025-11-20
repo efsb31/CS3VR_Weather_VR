@@ -1,0 +1,35 @@
+# =============== #
+# Unity .gitignore
+# =============== #
+
+[Ll]ibrary/
+[Tt]emp/
+[Bb]uild/
+[Bb]uilds/
+[Tt]ests/TestResults/
+obj/
+[Mm]emoryCaptures/
+Logs/
+UserSettings/
+
+# Visual Studio cache
+.vs/
+*.csproj
+*.sln
+*.user
+*.pidb
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+
+# Unity generated
+*.unitypackage
+*.meta
+
+# Crash dumps
+*.stackdump
+
+# OS junk
+.DS_Store
+Thumbs.db
